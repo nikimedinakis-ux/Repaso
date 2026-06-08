@@ -1,0 +1,116 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:Arial, sans-serif;
+    background:#000;
+}
+section{
+    margin:20px;
+    border:3px solid #2563EB;
+}
+.contenedor{
+    width:90%;
+    margin:20px auto;
+    border:3px solid #2563EB;
+    h1{
+        color:white;
+        text-align: center;
+        font-size: 45px;
+    }
+}
+header{
+    background-color: #2563EB;
+    padding:15px;
+    text-align:center;
+    border-bottom:3px solid #2563EB;
+}
+.principal{
+    display:flex;
+    min-height:400px;
+}
+nav{
+    width:220px;
+    padding:20px;
+    a{
+        display:block;
+        text-decoration:none;
+        color:white;
+        background:#2563EB;
+        padding:12px;
+        margin-bottom: 18px;
+        border-radius:6px;
+    }
+    a:hover{
+        background:#2807ff;
+    }
+}
+section{
+    flex:1;
+    padding:20px;
+    color:white;
+}
+footer{
+    text-align:center;
+    padding:15px;
+    background:#2563EB;
+    color:white;
+}
+section{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    color:white;
+     h1{
+        font-size:35px;
+        margin-bottom:20px;
+        text-align:center;
+    }
+    form{
+        display:flex;
+        gap:10px;
+        margin-bottom:20px;
+    }
+}
+.clima{
+    width:500px;
+    padding:30px;
+    background:#111;
+    border:3px solid #2563EB;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(37,99,235,0.5);
+}
+#ciudad{
+    width:250px;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    outline:none;
+}
+button{
+    padding:12px 20px;
+    background:#2563EB;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+#resultado{
+    width:400px;
+    min-height:100px;
+    padding:20px;
+    border:2px solid #2563EB;
+    border-radius:10px;
+    text-align:center;
+    font-size:18px;
+    background:rgba(37,99,235,0.15);
+}

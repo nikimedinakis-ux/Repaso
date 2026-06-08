@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONVERSOR</title>
+    <link rel="stylesheet" href="../css/estilo3.css">
+</head>
+<body>
+    <div class="contenedor">
+        <header>
+            <h1>Pagina De Nicol Medina</h1>
+        </header>
+        <div class="principal">
+            <nav>
+                <a href="../index.html">INICIO</a></li>
+                <a href="../paginas/pag1.html">HTML</a></li>
+                <a href="../paginas/pag2.html">CSS</a></li>
+                <a href="../paginas/pag3.html">JAVASCRIPT</a></li>
+                <a href="../paginas/pag4.html">CONVERSOR</a></li>
+                <a href="../paginas/pag5.html">CLIMA</a></li>
+            </nav>
+            <section>
+                <h2>Conversor De Bases</h2>
+                <div class="conversor">
+                    <label>Numero:</label>
+                    <input type="text" id="numero">
+                    <label>Base de origen:</label>
+                    <select id="origen">
+                        <option value="2">Binario (2)</option>
+                        <option value="8">Octal (8)</option>
+                        <option value="10">Decimal (10)</option>
+                        <option value="16">Hexadecimal (16)</option>
+                    </select>
+                    <label>Base de destino:</label>
+                    <select id="destino">
+                        <option value="2">Binario (2)</option>
+                        <option value="8">Octal (8)</option>
+                        <option value="10">Decimal (10)</option>
+                        <option value="16">Hexadecimal (16)</option>
+                    </select>
+                    <button onclick="convertir()">
+                        CALCULAR
+                    </button>
+                    <label>Resultado:</label>
+                    <input type="text" id="resultado" readonly>
+                </div>
+            </section>
+        </div>
+        <script src="../js/ej2.js"></script>
+        <footer>
+            Desarrollado por: Nicol Yasmin Medina Quispe, 2026
+        </footer>
+    </div>
+</body>
+</html>

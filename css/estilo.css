@@ -1,0 +1,141 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:Arial, sans-serif;
+    background:#000;
+}
+section{
+    margin:20px;
+    border:3px solid #2563EB;
+}
+.contenedor{
+    width:90%;
+    margin:20px auto;
+    border:3px solid #2563EB;
+    h1{
+        color:white;
+        text-align: center;
+        font-size: 45px;
+    }
+}
+header{
+    background-color: #2563EB;
+    padding:15px;
+    text-align:center;
+    border-bottom:3px solid #2563EB;
+}
+.principal{
+    display:flex;
+    min-height:400px;
+}
+nav{
+    width:220px;
+    padding:20px;
+    a{
+        display:block;
+        text-decoration:none;
+        color:white;
+        background:#2563EB;
+        padding:12px;
+        margin-bottom: 18px;
+        border-radius:6px;
+    }
+    a:hover{
+        background:#2807ff;
+    }
+}
+section{
+    flex:1;
+    padding:20px;
+    color:white;
+    h2{
+        font-size: 40px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        text-align: center;
+    }
+    p{
+        margin-bottom:15px;
+        text-align: justify;
+        font-size: 20px;
+    }
+}
+footer{
+    text-align:center;
+    padding:15px;
+    background:#2563EB;
+    color:white;
+}
+.menu2{
+    margin-bottom:20px;
+    a{
+        display:inline-block;
+        padding:10px 15px;
+        background:#2563EB;
+        color:white;
+        text-decoration:none;
+        border-radius:5px;
+        margin-right:10px;
+        font-size: 25px;
+    }
+    a:hover{
+        background:#5903da;
+    }
+}
+#tablas{
+    margin-top:20px;
+    h3{
+        font-size: 37px;
+        margin-bottom:10px;
+    }
+    table{
+    color:white;
+    border-collapse:collapse;
+    margin-top:10px;
+    border:1px solid #2563EB;
+    font-size: 18px;
+        th{
+            padding:8px;
+            background:#2563EB;
+        }
+        td{
+            padding:8px;
+            text-align: center;
+        }
+        img{
+        margin-top:10px;
+        margin-bottom: 10px;
+        margin-left: 6px;
+        margin-right: 6px;
+        border:3px solid #2563EB;
+        border-radius:10px;
+    }
+    }
+}
+#listas{
+    margin-top:20px;
+    h3{
+        font-size: 37px;
+        margin-bottom:10px;
+    }
+    ul{
+        margin-left:25px;
+        font-size: 28px;
+    }
+}
+#imagenes{
+    margin-top:20px;
+    h3{
+        font-size: 37px;
+        margin-bottom:10px;
+    }
+    img{
+        margin-top:10px;
+        margin-bottom: 10px;
+        margin-left: 6px;
+        border:3px solid #2563EB;
+        border-radius:10px;
+    }
+}
